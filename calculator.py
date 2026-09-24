@@ -1,3 +1,4 @@
+import utils.session
 import sys
 from mpcalc import MathEngine
 from PySide6.QtWidgets import (QApplication, QWidget, QVBoxLayout, QHBoxLayout, 
